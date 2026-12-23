@@ -1,0 +1,6 @@
+{
+  "name": "SK Shobhit Ludo",
+  "description": "Classic 4-player Ludo game with online multiplayer, private rooms, computer AI, local multiplayer, daily rewards, leaderboard, and Hindi/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
